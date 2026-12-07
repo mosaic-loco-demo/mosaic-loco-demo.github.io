@@ -3,7 +3,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-outdoor-02",
     "category": "ordinary-outdoor",
     "title": "Grasping in Outdoor Ravine Terrain",
-    "file": "videos/户外沟壑.mp4",
+    "file": "videos/outdoor_ravine_grasp.mp4",
     "tags": [
       "outdoor",
       "ravine",
@@ -16,7 +16,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-outdoor-03",
     "category": "ordinary-outdoor",
     "title": "Continuous Object Retrieval in a Wooded Area",
-    "file": "videos/树林连续拾取.mp4",
+    "file": "videos/woodland_continuous_object_retrieval.mp4",
     "tags": [
       "woodland",
       "repeated grasping",
@@ -29,7 +29,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-indoor-01",
     "category": "ordinary-indoor",
     "title": "Grasping a Bottle from a High Counter",
-    "file": "videos/室内高处瓶子.mp4",
+    "file": "videos/indoor_high_counter_bottle_grasp.mp4",
     "tags": [
       "bottle",
       "counter",
@@ -41,7 +41,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-indoor-03",
     "category": "ordinary-indoor",
     "title": "Continuous Object Grasping Indoors",
-    "file": "videos/室内连续抓取.mp4",
+    "file": "videos/indoor_continuous_object_grasping.mp4",
     "aspect": "2:1",
     "tags": [
       "indoor",
@@ -55,7 +55,7 @@ const VIDEO_LIBRARY = [
     "id": "extended-interaction-01",
     "category": "extended-interaction",
     "title": "Pressing an Elevator Button",
-    "file": "videos/按压电梯按钮.mp4",
+    "file": "videos/elevator_button_press.mp4",
     "tags": [
       "button press",
       "elevator"
@@ -66,7 +66,7 @@ const VIDEO_LIBRARY = [
     "id": "extended-interaction-03",
     "category": "extended-interaction",
     "title": "Plug Insertion and Removal at a Desktop Outlet",
-    "file": "videos/桌面拔插头.mp4",
+    "file": "videos/desktop_plug_insertion_removal.mp4",
     "aspect": "4:3",
     "tags": [
       "plug insertion",
@@ -79,7 +79,7 @@ const VIDEO_LIBRARY = [
     "id": "long-navigation-01",
     "category": "long-navigation",
     "title": "Collecting Multiple Ping-Pong Balls",
-    "file": "videos/连续捡乒乓球.mp4",
+    "file": "videos/ping_pong_ball_collection.mp4",
     "tags": [
       "outdoors",
       "multiple objects",
@@ -92,7 +92,7 @@ const VIDEO_LIBRARY = [
     "id": "long-navigation-02",
     "category": "long-navigation",
     "title": "Collecting Tennis Balls on a Court",
-    "file": "videos/捡网球.mp4",
+    "file": "videos/tennis_ball_collection.mp4",
     "tags": [
       "tennis court",
       "ball",
@@ -104,7 +104,7 @@ const VIDEO_LIBRARY = [
     "id": "long-navigation-03",
     "category": "navigation-grasp-place",
     "title": "Picking Up a Face Mask and Putting It in a Trash Bin",
-    "file": "videos/捡口罩放垃圾桶.mp4",
+    "file": "videos/face_mask_pickup_trash_bin.mp4",
     "tags": [
       "navigation",
       "grasping",
@@ -118,7 +118,7 @@ const VIDEO_LIBRARY = [
     "id": "extended-interaction-02",
     "category": "extended-interaction",
     "title": "Turning a Control Knob",
-    "file": "videos/旋转按钮.mp4",
+    "file": "videos/control_knob_rotation.mp4",
     "tags": [
       "knob turning",
       "rotary control",
@@ -130,7 +130,7 @@ const VIDEO_LIBRARY = [
     "id": "navigation-grasp-place-01",
     "category": "navigation-grasp-place",
     "title": "Picking Up a Ping-Pong Ball and Placing It in a Cup",
-    "file": "videos/捡乒乓球放杯子.mp4",
+    "file": "videos/ping_pong_ball_cup_placement.mp4",
     "tags": [
       "navigation",
       "grasping",
@@ -144,7 +144,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-outdoor-04",
     "category": "ordinary-outdoor",
     "title": "Grasping on an Outdoor Uphill Slope",
-    "file": "videos/户外上坡.mp4",
+    "file": "videos/outdoor_slope_grasp.mp4",
     "tags": [
       "outdoor",
       "uphill slope",
@@ -157,7 +157,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-indoor-02",
     "category": "ordinary-indoor",
     "title": "Climbing Indoor Steps to Grasp an Object",
-    "file": "videos/室内上台阶.mp4",
+    "file": "videos/indoor_step_ascent_grasp.mp4",
     "tags": [
       "indoor",
       "stairs",
@@ -170,7 +170,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-indoor-04",
     "category": "ordinary-indoor",
     "title": "Grasping an Object After Descending Indoor Steps",
-    "file": "videos/室内下台阶.mp4",
+    "file": "videos/indoor_step_descent_grasp.mp4",
     "tags": [
       "indoor",
       "descending steps",
@@ -183,7 +183,7 @@ const VIDEO_LIBRARY = [
     "id": "navigation-grasp-place-02",
     "category": "navigation-grasp-place",
     "title": "Picking Up a Tennis Ball and Placing It in the Basket",
-    "file": "videos/捡网球放篮子.mp4",
+    "file": "videos/tennis_ball_basket_placement.mp4",
     "tags": [
       "navigation",
       "grasping",
@@ -197,7 +197,7 @@ const VIDEO_LIBRARY = [
     "id": "follow-up-01",
     "category": "follow-up",
     "title": "Following on Outdoor Grass",
-    "file": "videos/户外草地跟随.mp4",
+    "file": "videos/outdoor_grass_target_following.mp4",
     "tags": [
       "follow up",
       "following",
@@ -210,7 +210,7 @@ const VIDEO_LIBRARY = [
     "id": "follow-up-02",
     "category": "follow-up",
     "title": "Following Up on Outdoor Steps",
-    "file": "videos/上台阶follow.mp4",
+    "file": "videos/outdoor_step_target_following.mp4",
     "tags": [
       "follow up",
       "following",
@@ -224,7 +224,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-outdoor-05",
     "category": "ordinary-outdoor",
     "title": "Climbing Outdoor Steps",
-    "file": "videos/户外上台阶.mp4",
+    "file": "videos/outdoor_step_ascent.mp4",
     "tags": [
       "outdoor",
       "steps",
@@ -237,7 +237,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-outdoor-06",
     "category": "ordinary-outdoor",
     "title": "Grasping an Apple Outdoors",
-    "file": "videos/室外抓苹果.mp4",
+    "file": "videos/outdoor_apple_grasp.mp4",
     "tags": [
       "outdoor",
       "apple",
@@ -250,7 +250,7 @@ const VIDEO_LIBRARY = [
     "id": "ordinary-indoor-05",
     "category": "ordinary-indoor",
     "title": "Grasping a Bottle from a Table",
-    "file": "videos/室内桌上瓶子.mp4",
+    "file": "videos/tabletop_bottle_grasp.mp4",
     "tags": [
       "indoor",
       "table",
